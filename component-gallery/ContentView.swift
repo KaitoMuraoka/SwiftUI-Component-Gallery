@@ -14,6 +14,9 @@ struct ContentView: View {
                 NavigationLink(destination: DatePickerMain()) {
                     Text("DatePicker")
                 }
+                NavigationLink(destination: FormMain()) {
+                    Text("Form")
+                }
             }
         }
     }
